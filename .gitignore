@@ -1,0 +1,17 @@
+# Private build brief. GitHub Pages publishes every committed file, so this must never be committed.
+BRIEF.md
+
+# Original colour photo. Only the processed misha.jpg and misha.webp are published
+assets/img/IMG_*
+
+# Dependencies and local tooling
+node_modules/
+package.json
+package-lock.json
+.claude/
+.vscode/
+.idea/
+*.log
+
+# macOS
+.DS_Store
